@@ -1,0 +1,18 @@
+# Local editor and agent state
+.vscode/
+
+# Local build system state
+.xmake/
+bin/
+build/
+
+# Python bytecode caches
+*.pyc
+**/__pycache__/
+
+# Locally downloaded sample-data paths
+data_sample/*_sample
+
+# Generated benchmark inputs and parser metadata
+memory_file/**/*.bin
+memory_file/**/*.json
